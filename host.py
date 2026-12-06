@@ -102,6 +102,8 @@ TOKEN = '8901539647:AAH0eVZ-wNkPTbpJsUacScQencVNbfyUQmo'  # 𝐑𝐞𝐩𝐥𝐚
 OWNER_ID = 8803937574
 ADMIN_ID = 8803937574
 YOUR_USERNAME = '@its_arushX'
+UPDATE_CHANNEL = 'https://t.me/your_channel'
+UPDATE_GROUP = 'https://t.me/your_group'
 
 # 𝐅𝐨𝐥𝐝𝐞𝐫 𝐬𝐞𝐭𝐮𝐩
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
